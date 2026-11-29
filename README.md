@@ -37,11 +37,6 @@ and on **visual perception** for autonomous driving and humanoid robotics.
       <td><a href="https://uniavc.tkpham.me">Page</a> · <a href="https://github.com/HKUST-LongGroup/uniavc-model">Code</a> · <a href="https://arxiv.org/abs/2610.24791">arXiv</a></td>
     </tr>
     <tr>
-      <td align="center"><img alt="arXiv 2026" src="https://img.shields.io/badge/arXiv-2026-B31B1B?style=flat-square"></td>
-      <td><strong>MemInStream</strong> · Memorizing or Merely Recognizing? Rethinking Streaming Video Memory Evaluation</td>
-      <td><a href="https://hkust-longgroup.github.io/MemInStream">Page</a> · <a href="https://github.com/HKUST-LongGroup/MemInStream">Code</a> · <a href="https://arxiv.org/abs/2611.15640">arXiv</a></td>
-    </tr>
-    <tr>
       <td align="center"><img alt="ECCV 2026" src="https://img.shields.io/badge/ECCV-2026-1F6FEB?style=flat-square"></td>
       <td><strong>AVTok</strong> ★ · 1D Unified Tokenization for Holistic Audio-Video Generation</td>
       <td><a href="https://hkust-longgroup.github.io/AVTok">Page</a> · <a href="https://arxiv.org/abs/2606.30811">arXiv</a></td>
@@ -50,6 +45,19 @@ and on **visual perception** for autonomous driving and humanoid robotics.
       <td align="center"><img alt="ACM MM 2025" src="https://img.shields.io/badge/ACM_MM-2025-0085CA?style=flat-square"></td>
       <td><strong>SpA2V</strong> ★ · Harnessing Spatial Auditory Cues for Audio-driven Spatially-aware Video Generation</td>
       <td><a href="https://spa2v.tkpham.me">Page</a> · <a href="https://arxiv.org/abs/2508.00782">arXiv</a> · <a href="https://dl.acm.org/doi/10.1145/3746027.3755705">Paper</a></td>
+    </tr>
+  </tbody>
+</table>
+
+### 📹 Streaming Video Understanding & Memory
+
+<table width="100%">
+  <thead><tr><th width="17%">Venue / type</th><th width="63%">Work</th><th width="20%">Links</th></tr></thead>
+  <tbody>
+    <tr>
+      <td align="center"><img alt="arXiv 2026" src="https://img.shields.io/badge/arXiv-2026-B31B1B?style=flat-square"></td>
+      <td><strong>MemInStream</strong> · Memorizing or Merely Recognizing? Rethinking Streaming Video Memory Evaluation</td>
+      <td><a href="https://hkust-longgroup.github.io/MemInStream">Page</a> · <a href="https://github.com/HKUST-LongGroup/MemInStream">Code</a> · <a href="https://arxiv.org/abs/2611.15640">arXiv</a></td>
     </tr>
   </tbody>
 </table>
