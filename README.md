@@ -108,7 +108,7 @@ and on **visual perception** for autonomous driving and humanoid robotics.
 ## 🐍 Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NEW_USERNAME/NEW_USERNAME/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NEW_USERNAME/NEW_USERNAME/output/github-snake.svg" />
-  <img alt="Snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/NEW_USERNAME/NEW_USERNAME/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ptkvn/ptkvn/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ptkvn/ptkvn/output/github-snake.svg" />
+  <img alt="Snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/ptkvn/ptkvn/output/github-snake.svg" />
 </picture>
